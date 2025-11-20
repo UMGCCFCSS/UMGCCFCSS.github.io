@@ -1,0 +1,11 @@
+---
+format: html
+aliases: 
+  - home.html
+project:
+  output-dir: docs/
+---
+
+
+This Quarto Website serves as a redirect page to various UMGCCC FCSR driven projects. Please select from the Project tab to investigate these individually
+

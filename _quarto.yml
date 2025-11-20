@@ -1,0 +1,38 @@
+project:
+  type: website
+  output-dir: docs/
+website:
+  google-analytics: 
+    tracking-id: "G-LZ35J3XE4D"
+  announcement: 
+    icon: info-circle
+    dismissable: true
+    content: "Thanks for investigating!"
+    type: info
+    position: below-navbar  
+  title: "UMGCC FCSS"
+  navbar:
+    logo: images/hex.svg
+    left:
+    - text: "Home"
+      href: index.qmd
+    - text: "Projects"
+      menu:
+      - text: "InstrumentQC"
+        href: https://umgccfcss.github.io/InstrumentQC/
+      - text: "Cytometry in R"
+        href: https://umgccfcss.github.io/CytometryInR/
+      - text: "BISCC_2025"
+        href: https://umgccfcss.github.io/BISCC_2025/
+    right:
+    - icon: github
+      href: https://github.com/UMGCCFCSS
+      aria-label: GitHub
+  page-footer:
+    background: light
+    left: University of Maryland, Baltimore
+    right: Built with [Quarto](https://quarto.org/). 
+
+format:
+  html:
+    theme: styles.scss
